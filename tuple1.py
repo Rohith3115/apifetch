@@ -1,0 +1,14 @@
+a=(1,2,3,4,5)
+b=a[0:5:2]
+c=a[::2]
+d=a[:3]
+e=a[:-1]
+f=a[-2:2]
+g=a[-5:-2]
+print(a[::-1])
+print(g)
+print(f)
+print(e)
+print(d)
+print(b)
+print(c)
